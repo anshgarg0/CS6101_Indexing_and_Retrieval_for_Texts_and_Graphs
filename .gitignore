@@ -4,3 +4,5 @@ assignment_1/__pycache__/
 assignment_1/DsetJSON/
 .venv313
 tmp
+assignment_1/runs/
+assignment_1/results/
