@@ -1,0 +1,4 @@
+dataset,n,R,L_build,alpha,build_s,avg_out_degree,max_out_degree,max_le_R,graph_file_MB,graph_plus_vectors_MB,peak_memory_GiB,entry_point,unreachable_from_s
+sift1m,1000000,64,100,1.2,201.0,57.81,64,True,264.0,776.0,2.58,123742,0
+quora,522931,64,100,1.2,84.2,56.9,64,True,138.1,405.8,2.01,429782,1
+nq,2681468,64,100,1.2,565.5,61.04,64,True,707.9,2080.8,4.59,1752150,309

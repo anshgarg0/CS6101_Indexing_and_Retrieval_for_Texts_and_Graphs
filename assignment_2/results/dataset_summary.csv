@@ -1,0 +1,5 @@
+dataset,corpus size,queries,original dim,search dim,128-d float32 corpus (MB),PCA,PCA sample size,PCA seed,variance explained
+SIFT1M,1000000,10000,128,128,512.0,none,-,-,-
+SIFT100K (dev set),100000,10000,128,128,51.2,none,-,-,-
+Quora,522931,10000,1024,128,267.7,scikit-learn PCA (covariance_eigh),200000,0,0.6177
+NQ,2681468,3452,1024,128,1372.9,scikit-learn PCA (covariance_eigh),200000,0,0.5994
